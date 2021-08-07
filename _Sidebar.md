@@ -1,4 +1,4 @@
 [[Home]]
 
 ##### migrate and update
-* [[migrate]] [[迁移指南]]
+* [[migrate]] | [[迁移指南]]

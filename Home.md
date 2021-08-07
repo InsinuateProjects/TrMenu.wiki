@@ -1,1 +1,2 @@
-Welcome to the TrMenu wiki!
+##### migrate and update
+* [[migrate]] | [[迁移指南]]
