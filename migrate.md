@@ -11,7 +11,7 @@ To help you update to the latest version faster, some mandatory and optional (op
 #### [Optional] settings.yml
 Because TabooLib 6.x updated the feature of automatically detecting the language of the executor, the node `Options.Language` was removed,
 Just remove the relevant nodes located in the configuration file:
-```
+```yaml
 Options:
   Language: en_US
 ```
@@ -20,11 +20,11 @@ Because TabooLib 6.x has updated the function of automatically updating configur
 Therefore, the language file is required to be'flattened' instead of'multi-level', so the original language file format cannot be read again.
 
 Suggestion: Delete all language files in the `plugins/TrMenu/lang` directory.
-#### [1.8 User] datasource.yml (player data file)
+#### [1.8 server] datasource.yml
 Because the 1.8 server-side JDBC driver is too old, it is necessary to make some modifications to the configuration file.
 However, this configuration file did not appear in the previous TrMenu (pre9 and previous) versions, so after completing the migration of the previous two configuration files, you need to start the server first.
 
-Not surprisingly, you will see the following error message:
+You will see the following error message:
 ```
 [xx:xx:xx] [Server thread/INFO]: [TrMenu] Enabling TrMenu v3.0-PRE-15
 [xx:xx:xx] [Server thread/WARN]: SLF4J: No SLF4J providers were found.
